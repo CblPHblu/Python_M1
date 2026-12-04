@@ -1,0 +1,29 @@
+{
+  "pairs": 60,
+  "documents": 36,
+  "profiling": "         37002 function calls in 0.013 seconds\n\n   Ordered by: cumulative time\n   List reduced from 19 to 8 due to restriction <8>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.001    0.001    0.013    0.013 /mnt/data/lr2_work/Filatov_LR1_Python_Core/src/school_lab/lr2_profile.py:18(without_cache)\n      120    0.004    0.000    0.012    0.000 /mnt/data/lr2_work/Filatov_LR1_Python_Core/src/school_lab/similarity.py:53(token_occurrences)\n     4942    0.002    0.000    0.005    0.000 /usr/lib/python3.13/tokenize.py:575(_generate_tokens_from_c_tokenizer)\n     4822    0.001    0.000    0.002    0.000 /usr/lib/python3.13/collections/__init__.py:450(_make)\n     2350    0.001    0.000    0.001    0.000 <string>:2(__init__)\n     2470    0.001    0.000    0.001    0.000 {built-in method builtins.any}\n      120    0.000    0.000    0.001    0.000 /mnt/data/lr2_work/Filatov_LR1_Python_Core/src/school_lab/similarity.py:41(template_line_numbers)\n     4822    0.001    0.000    0.001    0.000 {built-in method __new__ of type object at 0xa01020}\n\n\n",
+  "timings": {
+    "before": {
+      "seconds": [
+        0.024388342000065677,
+        0.004893994999974893,
+        0.004599882000093203,
+        0.00457492500004264,
+        0.004561503999866545
+      ],
+      "median_s": 0.004599882000093203
+    },
+    "after": {
+      "seconds": [
+        0.001660849000018061,
+        0.0014956109998820466,
+        0.0014740980000169657,
+        0.0014635320001161745,
+        0.0014719860000695917
+      ],
+      "median_s": 0.0014740980000169657
+    }
+  },
+  "same_results": true,
+  "speedup": 3.12
+}

@@ -1,0 +1,71 @@
+{
+  "python": "3.14.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "seed": 42,
+  "pipeline": "read/validate/tokenize; without full index or pairwise scan",
+  "results": [
+    {
+      "size": 100,
+      "repeats": 3,
+      "wall_median_s": 0.0516,
+      "wall_mean_s": 0.0547,
+      "peak_median_mb": 0.1989,
+      "runs": [
+        {
+          "seconds": 0.06098480001674034,
+          "peak_mb": 0.2017974853515625
+        },
+        {
+          "seconds": 0.051628899993374944,
+          "peak_mb": 0.1973876953125
+        },
+        {
+          "seconds": 0.05143990000942722,
+          "peak_mb": 0.1988964080810547
+        }
+      ]
+    },
+    {
+      "size": 1000,
+      "repeats": 3,
+      "wall_median_s": 0.5361,
+      "wall_mean_s": 0.5419,
+      "peak_median_mb": 0.2,
+      "runs": [
+        {
+          "seconds": 0.5683932999963872,
+          "peak_mb": 0.20742225646972656
+        },
+        {
+          "seconds": 0.5360679000150412,
+          "peak_mb": 0.19995975494384766
+        },
+        {
+          "seconds": 0.52127759999712,
+          "peak_mb": 0.1981639862060547
+        }
+      ]
+    },
+    {
+      "size": 5000,
+      "repeats": 3,
+      "wall_median_s": 2.619,
+      "wall_mean_s": 2.624,
+      "peak_median_mb": 0.1987,
+      "runs": [
+        {
+          "seconds": 2.6190311000100337,
+          "peak_mb": 0.19797992706298828
+        },
+        {
+          "seconds": 2.6170353000052273,
+          "peak_mb": 0.20238685607910156
+        },
+        {
+          "seconds": 2.6360214999876916,
+          "peak_mb": 0.19866466522216797
+        }
+      ]
+    }
+  ]
+}

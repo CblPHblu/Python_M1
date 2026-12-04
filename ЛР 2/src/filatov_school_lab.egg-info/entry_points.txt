@@ -1,0 +1,3 @@
+[console_scripts]
+school-lab = school_lab.cli:main
+school-lab2 = school_lab.lr2_cli:main

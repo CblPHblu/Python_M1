@@ -1,0 +1,2 @@
+# Разрешённый шаблон
+from typing import Iterable

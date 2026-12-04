@@ -1,0 +1,137 @@
+{
+  "counts": {
+    "submissions": 36,
+    "pairs": 60,
+    "families": 12,
+    "tune_pairs": 30,
+    "eval_pairs": 30
+  },
+  "methods": {
+    "token": {
+      "threshold": 0.05,
+      "tune": {
+        "tp": 18,
+        "tn": 0,
+        "fp": 12,
+        "fn": 0,
+        "undefined": 0,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75,
+        "undefined_share": 0.0
+      },
+      "eval": {
+        "tp": 18,
+        "tn": 0,
+        "fp": 12,
+        "fn": 0,
+        "undefined": 0,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75,
+        "undefined_share": 0.0
+      },
+      "examples": [
+        {
+          "left_id": "lab2-f06-v0",
+          "right_id": "lab2-f07-v0",
+          "score": 0.6521739130434783,
+          "template_only": true,
+          "relation": false,
+          "reason": "ошибка/неопределённость, нужен ручной разбор"
+        },
+        {
+          "left_id": "lab2-f06-v1",
+          "right_id": "lab2-f09-v2",
+          "score": 0.05,
+          "template_only": false,
+          "relation": false,
+          "reason": "ошибка/неопределённость, нужен ручной разбор"
+        },
+        {
+          "left_id": "lab2-f07-v0",
+          "right_id": "lab2-f08-v0",
+          "score": 0.6666666666666666,
+          "template_only": true,
+          "relation": false,
+          "reason": "ошибка/неопределённость, нужен ручной разбор"
+        },
+        {
+          "left_id": "lab2-f07-v1",
+          "right_id": "lab2-f10-v2",
+          "score": 0.05555555555555555,
+          "template_only": false,
+          "relation": false,
+          "reason": "ошибка/неопределённость, нужен ручной разбор"
+        },
+        {
+          "left_id": "lab2-f08-v0",
+          "right_id": "lab2-f09-v0",
+          "score": 0.5172413793103449,
+          "template_only": true,
+          "relation": false,
+          "reason": "ошибка/неопределённость, нужен ручной разбор"
+        },
+        {
+          "left_id": "lab2-f08-v1",
+          "right_id": "lab2-f11-v2",
+          "score": 0.05263157894736842,
+          "template_only": false,
+          "relation": false,
+          "reason": "ошибка/неопределённость, нужен ручной разбор"
+        }
+      ]
+    },
+    "ast": {
+      "threshold": 1.0,
+      "tune": {
+        "tp": 18,
+        "tn": 12,
+        "fp": 0,
+        "fn": 0,
+        "undefined": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "undefined_share": 0.0
+      },
+      "eval": {
+        "tp": 18,
+        "tn": 12,
+        "fp": 0,
+        "fn": 0,
+        "undefined": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "undefined_share": 0.0
+      },
+      "examples": [
+        {
+          "left_id": "lab2-f06-v0",
+          "right_id": "lab2-f06-v1",
+          "score": 1.0,
+          "template_only": false,
+          "relation": true,
+          "reason": "диагностический случай, не ошибка"
+        },
+        {
+          "left_id": "lab2-f06-v0",
+          "right_id": "lab2-f06-v2",
+          "score": 1.0,
+          "template_only": false,
+          "relation": true,
+          "reason": "диагностический случай, не ошибка"
+        },
+        {
+          "left_id": "lab2-f06-v1",
+          "right_id": "lab2-f06-v2",
+          "score": 1.0,
+          "template_only": false,
+          "relation": true,
+          "reason": "диагностический случай, не ошибка"
+        }
+      ]
+    }
+  }
+}

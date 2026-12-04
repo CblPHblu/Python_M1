@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: filatov-school-lab
+Version: 0.2.0
+Summary: ЛР 1–2: приём работ и анализ сходства (Python Core)
+Requires-Python: >=3.10
+Provides-Extra: test
+Requires-Dist: pytest>=8; extra == "test"
