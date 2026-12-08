@@ -1,0 +1,71 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seed": 42,
+  "pipeline": "read/validate/tokenize; without full index or pairwise scan",
+  "results": [
+    {
+      "size": 100,
+      "repeats": 3,
+      "wall_median_s": 0.0352,
+      "wall_mean_s": 0.0348,
+      "peak_median_mb": 0.083,
+      "runs": [
+        {
+          "seconds": 0.035211599999911414,
+          "peak_mb": 0.08863639831542969
+        },
+        {
+          "seconds": 0.0338479780000398,
+          "peak_mb": 0.08295631408691406
+        },
+        {
+          "seconds": 0.03523680900002546,
+          "peak_mb": 0.08239555358886719
+        }
+      ]
+    },
+    {
+      "size": 1000,
+      "repeats": 3,
+      "wall_median_s": 0.3767,
+      "wall_mean_s": 0.368,
+      "peak_median_mb": 0.081,
+      "runs": [
+        {
+          "seconds": 0.37831171500010896,
+          "peak_mb": 0.08100605010986328
+        },
+        {
+          "seconds": 0.37667135200013036,
+          "peak_mb": 0.08664703369140625
+        },
+        {
+          "seconds": 0.34900481200020295,
+          "peak_mb": 0.08006763458251953
+        }
+      ]
+    },
+    {
+      "size": 5000,
+      "repeats": 3,
+      "wall_median_s": 1.793,
+      "wall_mean_s": 1.7948,
+      "peak_median_mb": 0.0791,
+      "runs": [
+        {
+          "seconds": 1.7930475690000094,
+          "peak_mb": 0.07966423034667969
+        },
+        {
+          "seconds": 1.7885150959998555,
+          "peak_mb": 0.07906723022460938
+        },
+        {
+          "seconds": 1.8028346769999644,
+          "peak_mb": 0.07830333709716797
+        }
+      ]
+    }
+  ]
+}

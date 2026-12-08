@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: filatov-school-lab
+Version: 0.3.0
+Summary: ЛР 1–3: приём, сходство, исполнитель заданий и SQLite (Python Core)
+Requires-Python: >=3.10
+Provides-Extra: test
+Requires-Dist: pytest>=8; extra == "test"
