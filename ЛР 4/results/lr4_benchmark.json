@@ -1,0 +1,56 @@
+{
+  "python": "3.14.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "mode": "sequential sqlite analysis, without external services",
+  "seed": 42,
+  "measurements": [
+    {
+      "jobs": 10,
+      "repeats": 3,
+      "wall_median_s": 0.100123,
+      "throughput_median_jobs_s": 99.88,
+      "errors": 0,
+      "runs": [
+        {
+          "wall_s": 0.0999,
+          "throughput_jobs_s": 100.1,
+          "errors": 0
+        },
+        {
+          "wall_s": 0.100123,
+          "throughput_jobs_s": 99.88,
+          "errors": 0
+        },
+        {
+          "wall_s": 0.10174,
+          "throughput_jobs_s": 98.29,
+          "errors": 0
+        }
+      ]
+    },
+    {
+      "jobs": 30,
+      "repeats": 3,
+      "wall_median_s": 0.388788,
+      "throughput_median_jobs_s": 77.16,
+      "errors": 0,
+      "runs": [
+        {
+          "wall_s": 0.388788,
+          "throughput_jobs_s": 77.16,
+          "errors": 0
+        },
+        {
+          "wall_s": 0.375002,
+          "throughput_jobs_s": 80.0,
+          "errors": 0
+        },
+        {
+          "wall_s": 0.662252,
+          "throughput_jobs_s": 45.3,
+          "errors": 0
+        }
+      ]
+    }
+  ]
+}

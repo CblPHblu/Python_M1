@@ -1,0 +1,8 @@
+{
+  "max_attempts": 3,
+  "backoff_seconds": 0.02,
+  "jitter_seconds": 0.01,
+  "database": "results/lr4.sqlite3",
+  "event_log": "results/lr4_events.jsonl",
+  "mode": "local_single_process"
+}

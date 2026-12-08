@@ -1,0 +1,5 @@
+[console_scripts]
+school-lab = school_lab.cli:main
+school-lab2 = school_lab.lr2_cli:main
+school-lab3 = school_lab.lr3_cli:main
+school-lab4 = school_lab.lr4_cli:main

@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-08T22:12:15.227751+00:00", "correlation_id": "demo-1", "job_id": "0b9cf37c-6ffc-45e1-8573-1d3249a0d982", "attempt_no": 1, "status": "succeeded", "duration_ms": 0.265, "error_code": null, "analyzer_version": "1.0"}
+{"timestamp": "2026-12-08T22:12:49.338140+00:00", "correlation_id": "demo-failing", "job_id": "2fd4748b-f015-4d40-a1bf-a16034c52621", "attempt_no": 1, "status": "retry", "duration_ms": 0.012, "error_code": "TRANSIENT", "analyzer_version": "1.0"}
+{"timestamp": "2026-12-08T22:12:49.368712+00:00", "correlation_id": "demo-failing", "job_id": "2fd4748b-f015-4d40-a1bf-a16034c52621", "attempt_no": 2, "status": "succeeded", "duration_ms": 0.199, "error_code": null, "analyzer_version": "1.0"}
+{"timestamp": "2026-12-08T22:18:12.945379+00:00", "correlation_id": "test-lr4", "job_id": "9f3c621e-2dbc-430e-93ad-87f6879dbc77", "attempt_no": 1, "status": "succeeded", "duration_ms": 0.253, "error_code": null, "analyzer_version": "1.0"}
